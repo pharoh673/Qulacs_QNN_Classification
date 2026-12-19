@@ -1,6 +1,6 @@
 # Quantum Neural Networks for Binary Classification: Iris and Cancer Datasets with Qulacs
 
-This repository implements a **Quantum Neural Network (QNN)** for **binary classification** on the **Iris** and **Cancer** datasets. Using **Qulacs**, a high-performance quantum simulator, we build and train quantum circuits for classification tasks, exploring both **Adam optimizer** and **Parameter-Shift gradient** methods for optimization.
+This repository implements a **Quantum Neural Network (QNN)** for **binary classification** on the **Iris** and **Cancer** datasets. Using **Qulacs**, a high-performance quantum simulator, we build and train quantum circuits for classification tasks, exploring Adam and stochastic gradient descent (SGD) for parameter updates, and finite differences and the parameter-shift rule for gradient estimation.
 
 ## 🚀 **Project Overview**
 
@@ -11,7 +11,7 @@ This project demonstrates the application of **Quantum Machine Learning (QML)** 
 We implement a **Variational Quantum Neural Network (QNN)** with:
 - **Angle encoding** to map classical data to quantum states
 - **Variational layers** composed of **RX**, **RY**, **RZ** rotations and **CNOT** gates for entanglement
-- **Trainable quantum parameters** optimized using **Adam** or **Parameter-Shift SGD** optimizers
+- **Trainable quantum parameters** optimized using **Adam** or **SGD**
 
 ## 🛠️ **Technologies & Tools**
 
@@ -35,12 +35,12 @@ We implement a **Variational Quantum Neural Network (QNN)** with:
    - **Parameter-Shift** and **Finite-Difference** gradient methods are implemented to update quantum parameters during training.
    - Two optimizers are used:
      - **Adam optimizer**: Faster convergence using numeric gradients.
-     - **SGD optimizer with parameter-shift**: Exact gradients with a slower, more precise optimization process.
+     - **SGD optimizer with parameter-shift**: The parameter-shift rule estimates gradients from shifted circuit evaluations.
 
 4. **Training & Evaluation**:
    - Models are trained using **Iris** and **Cancer** datasets.
    - **Accuracy** and **loss curves** are tracked over multiple epochs.
-   - We compare the performance of the Adam and Parameter-Shift optimizers.
+   - We compare the performance of Adam and SGD with parameter-shift gradients.
 
 ## ⚡ **Results**
 
@@ -49,7 +49,7 @@ We implement a **Variational Quantum Neural Network (QNN)** with:
    - **95% validation accuracy** using **4-qubit variational quantum circuit**.
 
 - **Cancer Dataset**:
-   - Achieved **98-100% accuracy** using **Parameter-Shift optimization** for exact quantum gradients.
+   - Achieved **98-100% accuracy** in runs using parameter-shift gradients.
 
 ## Open the notebook
 
