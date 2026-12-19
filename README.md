@@ -51,20 +51,14 @@ We implement a **Variational Quantum Neural Network (QNN)** with:
 - **Cancer Dataset**:
    - Achieved **98-100% accuracy** using **Parameter-Shift optimization** for exact quantum gradients.
 
-## 📂 **Project Files**
+## Open the notebook
 
-- `iris_cancer_qnn.ipynb`: Jupyter notebook containing the quantum neural network model for the Iris and Cancer datasets.
-- `data_preprocessing.py`: Script for loading and preprocessing the datasets.
-- `qnn_model.py`: Contains the QNN circuit design and functions for training, prediction, and gradient computation.
-- `optimizers.py`: Implementation of Adam and SGD optimizers with gradient functions.
-- `utils.py`: Utility functions for accuracy evaluation and visualization.
+- [qulacs_models.ipynb](qulacs_models.ipynb)
 
-## 📝 **How to Run**
+To work locally with Jupyter installed, run
 
-To run the notebook and experiment with the model:
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/yourusername/quantum-neural-network.git
-   cd quantum-neural-network
+```bash
+git clone https://github.com/pharoh673/Qulacs_QNN_Classification.git
+cd Qulacs_QNN_Classification
+jupyter notebook
+```
